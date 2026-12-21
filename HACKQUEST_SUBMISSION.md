@@ -17,9 +17,15 @@ Reach subnet teams through open-source validator templates and reproducible issu
 - 45–70s • Verify [0,1], forge the claim, then repeat the accepted MCP request to show replay rejection.
 - 70–90s • Run the probe and export the Markdown audit. Distinguish chain connectivity from modeled rewards.
 
-## Before submission
+## Submission Links & Disclosure
 
-Add public licensed repository, working project URL, demo and pitch link, contact details, confirmed payout wallet and prior-work disclosure. This prototype was built during the hackathon. Confirm all declarations with the entrant.
+- **Track:** Track 2 · Developer Tools & Infrastructure (`$3,000 USD`)
+- **Repository (MIT):** https://github.com/talkingape/yumaguard-bittensor-mcp
+- **Live Project URL:** https://talkingape.github.io/yumaguard-bittensor-mcp/
+- **Demo & Pitch Video:** https://youtu.be/vPeQBQ0O_as (MP4 release backup: https://github.com/talkingape/yumaguard-bittensor-mcp/releases/tag/v0.1.0)
+- **Builder:** Gang Wang (`uncaughtape@gmail.com` · GitHub `talkingape` · Telegram `@talkingape`)
+- **Payout Wallet (EVM):** `0x13523bEBaf8d054beB8470911F5A6d5275E7E60a`
+- **Prior-work disclosure:** Built from scratch during the 2026 Bittensor Global Hackathon with zero runtime dependencies. No live subnet has been deployed.
 
 ## Alternative Track 1 route
 
