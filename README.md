@@ -1,6 +1,11 @@
 # YumaGuard
 
-Run synthetic Bittensor incentive tests on Node 24, without wallets, accounts or runtime dependencies. Open docs/index.html offline or run npm run demo and npm run audit. For live read-only data use npm run probe. Refresh the console with npm run --silent probe > probe.json followed by npm run build. Without that file the builder uses a labeled synthetic fixture.
+- **Live Interactive Lab (GitHub Pages):** https://talkingape.github.io/yumaguard-bittensor-mcp/
+- **Demo & Pitch Video (YouTube):** https://youtu.be/vPeQBQ0O_as
+- **Release Backup (`v0.1.0`):** https://github.com/talkingape/yumaguard-bittensor-mcp/releases/tag/v0.1.0
+- **License:** MIT (`LICENSE`)
+
+Run synthetic Bittensor incentive tests on Node 24, without wallets, accounts or runtime dependencies. Open `docs/index.html` offline (or the live Pages URL above) or run `npm run demo` and `npm run audit`. For live read-only data use `npm run probe`. Refresh the console with `npm run --silent probe > probe.json` followed by `npm run build`. Without that file the builder uses a labeled synthetic fixture.
 
 Install development dependencies with npm install, then run npm run typecheck and npm test. Start MCP with node src/mcp_server.ts from this directory. Use the absolute script path in other clients. Example client entry:
 
