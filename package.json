@@ -1,0 +1,18 @@
+{
+  "name":"yumaguard",
+  "private":true,
+  "type":"module",
+  "engines":{"node":">=24"},
+  "scripts":{
+    "typecheck":"tsc --noEmit --strict --target es2023 --module nodenext --allowImportingTsExtensions src/*.ts",
+    "test":"node --test test/*.mjs",
+    "probe":"node src/cli.ts probe",
+    "audit":"node src/cli.ts audit",
+    "audit-live":"node src/cli.ts audit-live",
+    "parity":"node src/cli.ts parity",
+    "demo":"node src/cli.ts demo",
+    "build":"node build_console.mjs",
+    "mcp":"node src/mcp_server.ts"
+  },
+  "devDependencies":{"typescript":"5.9.3","@types/node":"22.20.8"}
+}
